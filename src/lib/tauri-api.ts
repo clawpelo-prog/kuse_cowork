@@ -126,7 +126,7 @@ export async function getSettings(): Promise<Settings> {
       const parsed = JSON.parse(stored);
       return {
         api_key: parsed.apiKey || "",
-        model: parsed.model || "claude-sonnet-4-5-20250929",
+        model: parsed.model || "claude-sonnet-4-6",
         base_url: parsed.baseUrl || "https://api.anthropic.com",
         max_tokens: parsed.maxTokens || 4096,
         temperature: parsed.temperature ?? 0.7,
@@ -135,7 +135,7 @@ export async function getSettings(): Promise<Settings> {
     }
     return {
       api_key: "",
-      model: "claude-sonnet-4-5-20250929",
+      model: "claude-sonnet-4-6",
       base_url: "https://api.anthropic.com",
       max_tokens: 4096,
       temperature: 0.7,

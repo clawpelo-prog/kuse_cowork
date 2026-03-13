@@ -163,8 +163,11 @@ export const PROVIDER_PRESETS: Record<string, ProviderConfig> = {
 export const AVAILABLE_MODELS = [
   // ========== Official API Services ==========
   // Claude Models (Anthropic)
-  { id: "claude-opus-4-5-20251101", name: "Claude Opus 4.5", description: "Most capable", provider: "anthropic", baseUrl: "https://api.anthropic.com" },
-  { id: "claude-sonnet-4-5-20250929", name: "Claude Sonnet 4.5", description: "Enhanced balanced model", provider: "anthropic", baseUrl: "https://api.anthropic.com" },
+  { id: "claude-opus-4-6", name: "Claude Opus 4.6", description: "Most capable", provider: "anthropic", baseUrl: "https://api.anthropic.com" },
+  { id: "claude-sonnet-4-6", name: "Claude Sonnet 4.6", description: "Best balance of speed and intelligence", provider: "anthropic", baseUrl: "https://api.anthropic.com" },
+  { id: "claude-haiku-4-5-20251001", name: "Claude Haiku 4.5", description: "Fastest and most compact", provider: "anthropic", baseUrl: "https://api.anthropic.com" },
+  { id: "claude-opus-4-5-20251101", name: "Claude Opus 4.5", description: "Previous generation capable", provider: "anthropic", baseUrl: "https://api.anthropic.com" },
+  { id: "claude-sonnet-4-5-20250929", name: "Claude Sonnet 4.5", description: "Previous generation balanced", provider: "anthropic", baseUrl: "https://api.anthropic.com" },
 
   // GPT Models (OpenAI)
   // GPT-5 series uses Responses API
@@ -219,7 +222,7 @@ export const AVAILABLE_MODELS = [
 
 const DEFAULT_SETTINGS: Settings = {
   apiKey: "",
-  model: "claude-sonnet-4-5-20250929",
+  model: "claude-sonnet-4-6",
   baseUrl: "https://api.anthropic.com",
   maxTokens: 4096,
   temperature: 0.7,

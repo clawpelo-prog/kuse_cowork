@@ -42,7 +42,7 @@ impl Default for Settings {
     fn default() -> Self {
         Self {
             api_key: String::new(),
-            model: "claude-sonnet-4-20250514".to_string(),
+            model: "claude-sonnet-4-6".to_string(),
             base_url: "https://api.anthropic.com".to_string(),
             max_tokens: 4096,
             temperature: 0.7,

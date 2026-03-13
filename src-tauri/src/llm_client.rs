@@ -944,7 +944,17 @@ mod tests {
     #[test]
     fn test_provider_from_model() {
         // Claude model
-        let config = ProviderConfig::from_model("claude-sonnet-4-5-20250929");
+        let config = ProviderConfig::from_model("claude-sonnet-4-6");
+        assert_eq!(config.id, "anthropic");
+        assert_eq!(config.api_format, ApiFormat::Anthropic);
+
+        // Claude Opus 4.6
+        let config = ProviderConfig::from_model("claude-opus-4-6");
+        assert_eq!(config.id, "anthropic");
+        assert_eq!(config.api_format, ApiFormat::Anthropic);
+
+        // Claude Haiku 4.5
+        let config = ProviderConfig::from_model("claude-haiku-4-5-20251001");
         assert_eq!(config.id, "anthropic");
         assert_eq!(config.api_format, ApiFormat::Anthropic);
 
